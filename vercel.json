@@ -29,6 +29,14 @@
       "dest": "/linktree/index.html"
     },
     {
+      "src": "/ig$",
+      "dest": "/ig/index.html"
+    },
+    {
+      "src": "/links$",
+      "dest": "/ig/index.html"
+    },
+    {
       "src": "/recomendaciones$",
       "dest": "/recomendaciones/index.html"
     },
